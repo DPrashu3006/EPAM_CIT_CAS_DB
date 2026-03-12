@@ -1,0 +1,15 @@
+D:\EPAM_CIT_CAS_DB\EPAM_CIT_CAS_DB\CIT_Authorization\bin\Debug\net8.0\CIT_Authorization.deps.json
+D:\EPAM_CIT_CAS_DB\EPAM_CIT_CAS_DB\CIT_Authorization\bin\Debug\net8.0\CIT_Authorization.runtimeconfig.json
+D:\EPAM_CIT_CAS_DB\EPAM_CIT_CAS_DB\CIT_Authorization\bin\Debug\net8.0\CIT_Authorization.dll
+D:\EPAM_CIT_CAS_DB\EPAM_CIT_CAS_DB\CIT_Authorization\bin\Debug\net8.0\CIT_Authorization.pdb
+D:\EPAM_CIT_CAS_DB\EPAM_CIT_CAS_DB\CIT_Authorization\obj\Debug\net8.0\CIT_Authorization.csproj.AssemblyReference.cache
+D:\EPAM_CIT_CAS_DB\EPAM_CIT_CAS_DB\CIT_Authorization\obj\Debug\net8.0\CIT_Authorization.GeneratedMSBuildEditorConfig.editorconfig
+D:\EPAM_CIT_CAS_DB\EPAM_CIT_CAS_DB\CIT_Authorization\obj\Debug\net8.0\CIT_Authorization.AssemblyInfoInputs.cache
+D:\EPAM_CIT_CAS_DB\EPAM_CIT_CAS_DB\CIT_Authorization\obj\Debug\net8.0\CIT_Authorization.AssemblyInfo.cs
+D:\EPAM_CIT_CAS_DB\EPAM_CIT_CAS_DB\CIT_Authorization\obj\Debug\net8.0\CIT_Authorization.csproj.CoreCompileInputs.cache
+D:\EPAM_CIT_CAS_DB\EPAM_CIT_CAS_DB\CIT_Authorization\obj\Debug\net8.0\CIT_Authorization.sourcelink.json
+D:\EPAM_CIT_CAS_DB\EPAM_CIT_CAS_DB\CIT_Authorization\obj\Debug\net8.0\CIT_Authorization.dll
+D:\EPAM_CIT_CAS_DB\EPAM_CIT_CAS_DB\CIT_Authorization\obj\Debug\net8.0\refint\CIT_Authorization.dll
+D:\EPAM_CIT_CAS_DB\EPAM_CIT_CAS_DB\CIT_Authorization\obj\Debug\net8.0\CIT_Authorization.pdb
+D:\EPAM_CIT_CAS_DB\EPAM_CIT_CAS_DB\CIT_Authorization\obj\Debug\net8.0\CIT_Authorization.genruntimeconfig.cache
+D:\EPAM_CIT_CAS_DB\EPAM_CIT_CAS_DB\CIT_Authorization\obj\Debug\net8.0\ref\CIT_Authorization.dll

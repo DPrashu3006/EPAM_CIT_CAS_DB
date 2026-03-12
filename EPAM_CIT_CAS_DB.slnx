@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CIT.DatabaseMigrator/CIT.DatabaseMigrator.csproj" Id="10052606-3c71-4d9a-a9e5-1566139f0413" />
+  <Project Path="CIT_Authorization/CIT_Authorization.csproj" Id="b957daaa-333f-452e-9093-470ed418b616" />
+  <Project Path="EPAM_CIT_CAS_DB/EPAM_CIT_CAS_DB.csproj" />
+</Solution>
